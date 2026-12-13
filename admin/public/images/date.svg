@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbe9e7"/>
+      <stop offset="1" stop-color="#f3cdc4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <rect width="600" height="600" rx="48" fill="url(#glow)"/>
+  <ellipse cx="300" cy="500" rx="150" ry="26" fill="#000000" opacity="0.07"/>
+  
+  <g>
+    <ellipse cx="255" cy="320" rx="52" ry="86" transform="rotate(-18 255 320)" fill="#8d6e63"/>
+    <ellipse cx="255" cy="315" rx="40" ry="72" transform="rotate(-18 255 315)" fill="#a1887f" opacity="0.6"/>
+    <ellipse cx="345" cy="320" rx="52" ry="86" transform="rotate(18 345 320)" fill="#8d6e63"/>
+    <ellipse cx="345" cy="315" rx="40" ry="72" transform="rotate(18 345 315)" fill="#a1887f" opacity="0.6"/>
+    <ellipse cx="300" cy="380" rx="56" ry="70" fill="#795548"/>
+    <ellipse cx="300" cy="375" rx="42" ry="54" fill="#a1887f" opacity="0.55"/>
+    <path d="M300 240 L300 210" stroke="#5d4037" stroke-width="4"/>
+    <path d="M255 245 L250 215" stroke="#5d4037" stroke-width="4"/>
+    <path d="M345 245 L350 215" stroke="#5d4037" stroke-width="4"/>
+  </g>
+
+  <text x="300" y="560" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30"
+        fill="#ffffff" fill-opacity="0.9" text-anchor="middle" font-weight="600">和田红枣</text>
+  <text x="300" y="70" font-size="46" text-anchor="middle">🌰</text>
+</svg>

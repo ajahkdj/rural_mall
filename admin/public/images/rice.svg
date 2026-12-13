@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="1" stop-color="#f3e6c2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <rect width="600" height="600" rx="48" fill="url(#glow)"/>
+  <ellipse cx="300" cy="500" rx="150" ry="26" fill="#000000" opacity="0.07"/>
+  
+  <path d="M200 320 L400 320 L370 470 L230 470 Z" fill="#d7ccc8"/>
+  <path d="M200 320 L400 320 L392 355 L208 355 Z" fill="#ffcc80"/>
+  <g fill="#fff8e1">
+    <ellipse cx="300" cy="390" rx="80" ry="42"/>
+    <ellipse cx="240" cy="360" rx="40" ry="22" transform="rotate(-25 240 360)"/>
+    <ellipse cx="360" cy="360" rx="40" ry="22" transform="rotate(25 360 360)"/>
+  </g>
+  <g fill="#f5e6b8">
+    <ellipse cx="290" cy="385" rx="20" ry="10"/><ellipse cx="320" cy="400" rx="20" ry="10"/>
+    <ellipse cx="270" cy="405" rx="18" ry="9"/><ellipse cx="330" cy="375" rx="16" ry="8"/>
+  </g>
+  <path d="M300 235 C300 200 330 185 360 190 C355 225 325 245 300 235 Z" fill="#8d9440"/>
+  <path d="M300 235 C300 205 275 190 250 195 C255 225 280 245 300 235 Z" fill="#a5ac4a"/>
+  <path d="M300 235 L300 300" stroke="#7b8a2f" stroke-width="6" stroke-linecap="round"/>
+
+  <text x="300" y="560" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30"
+        fill="#ffffff" fill-opacity="0.9" text-anchor="middle" font-weight="600">五常大米</text>
+  <text x="300" y="70" font-size="46" text-anchor="middle">🌾</text>
+</svg>

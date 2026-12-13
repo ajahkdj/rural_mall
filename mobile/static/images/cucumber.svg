@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf5e0"/>
+      <stop offset="1" stop-color="#c8e6c9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <rect width="600" height="600" rx="48" fill="url(#glow)"/>
+  <ellipse cx="300" cy="500" rx="150" ry="26" fill="#000000" opacity="0.07"/>
+  
+  <rect x="230" y="180" width="120" height="300" rx="60" fill="#4caf50" transform="rotate(20 290 330)"/>
+  <rect x="245" y="195" width="90" height="270" rx="45" fill="#81c784" transform="rotate(20 290 330)"/>
+  <g fill="#2e7d32" opacity="0.5">
+    <circle cx="275" cy="240" r="5"/><circle cx="305" cy="280" r="5"/><circle cx="285" cy="320" r="5"/>
+    <circle cx="315" cy="360" r="5"/><circle cx="295" cy="400" r="5"/>
+  </g>
+  <path d="M250 195 L235 165" stroke="#33691e" stroke-width="8" stroke-linecap="round"/>
+
+  <text x="300" y="560" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30"
+        fill="#ffffff" fill-opacity="0.9" text-anchor="middle" font-weight="600">有机黄瓜</text>
+  <text x="300" y="70" font-size="46" text-anchor="middle">🥒</text>
+</svg>

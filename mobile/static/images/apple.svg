@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde7e9"/>
+      <stop offset="1" stop-color="#f8c9cd"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <rect width="600" height="600" rx="48" fill="url(#glow)"/>
+  <ellipse cx="300" cy="500" rx="150" ry="26" fill="#000000" opacity="0.07"/>
+  
+  <path d="M300 180 C240 140 180 190 185 280 C190 370 250 440 300 440 C350 440 410 370 415 280 C420 190 360 140 300 180 Z" fill="#e53935"/>
+  <path d="M300 190 C270 165 235 185 232 240 C228 300 265 340 300 345 Z" fill="#ff6f60" opacity="0.55"/>
+  <path d="M300 180 C305 150 320 130 350 125" stroke="#6d4c41" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M300 175 C320 150 360 150 380 170 C355 195 320 195 300 175 Z" fill="#43a047"/>
+
+  <text x="300" y="560" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30"
+        fill="#ffffff" fill-opacity="0.9" text-anchor="middle" font-weight="600">洛川苹果</text>
+  <text x="300" y="70" font-size="46" text-anchor="middle">🍎</text>
+</svg>

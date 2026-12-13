@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e7f3e9"/>
+      <stop offset="1" stop-color="#c4e0c8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <rect width="600" height="600" rx="48" fill="url(#glow)"/>
+  <ellipse cx="300" cy="500" rx="150" ry="26" fill="#000000" opacity="0.07"/>
+  
+  <path d="M210 330 L390 330 L370 470 L230 470 Z" fill="#c8b39a"/>
+  <path d="M210 330 L390 330 L384 360 L216 360 Z" fill="#a1887f"/>
+  <path d="M230 200 C270 160 330 160 370 200 C330 200 270 200 230 200 Z" fill="#2e7d32"/>
+  <path d="M260 210 C285 185 315 185 340 210 C315 225 285 225 260 210 Z" fill="#43a047"/>
+  <path d="M300 200 L300 330" stroke="#5d4037" stroke-width="6"/>
+  <g fill="#66bb6a">
+    <ellipse cx="270" cy="240" rx="26" ry="14" transform="rotate(-30 270 240)"/>
+    <ellipse cx="330" cy="240" rx="26" ry="14" transform="rotate(30 330 240)"/>
+    <ellipse cx="300" cy="270" rx="26" ry="14"/>
+  </g>
+
+  <text x="300" y="560" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30"
+        fill="#ffffff" fill-opacity="0.9" text-anchor="middle" font-weight="600">武夷岩茶</text>
+  <text x="300" y="70" font-size="46" text-anchor="middle">🍵</text>
+</svg>

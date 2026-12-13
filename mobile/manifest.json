@@ -1,0 +1,33 @@
+{
+  "name": "乡村振兴助农商城",
+  "appid": "__UNI__AIDEMO",
+  "description": "农产品展示与订购 - uni-app 移动端",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "compilerVersion": 3,
+    "splashscreen": { "alwaysShowBeforeRender": true, "waiting": true, "autoclose": true }
+  },
+  "h5": {
+    "devServer": {
+      "port": 8080,
+      "disableHostCheck": true,
+      "proxy": {
+        "/api": {
+          "target": "http://localhost:3000",
+          "changeOrigin": true,
+          "secure": false
+        }
+      }
+    }
+  },
+  "mp-weixin": {
+    "appid": "touristappid",
+    "setting": { "urlCheck": false, "requestDomain": [] },
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}

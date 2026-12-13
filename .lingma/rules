@@ -1,0 +1,33 @@
+# 项目统一编码规范（PC 端 / 移动端 / 后端共用）
+
+## 技术栈
+- 后端：Node.js 18+ / Express 4 / mysql2（或 JSON 内存库降级）
+- PC 管理端：Vue 3（script setup）+ Vite + Element Plus + Pinia + Vue Router 4 + Axios
+- 移动端：uni-app（Vue 3，script setup），仅用 view/text/image 等内置组件，样式单位 rpx
+
+## 命名规范
+- 组件文件名：大驼峰（ProductList.vue）；页面目录：小写中划线
+- API 函数：小驼峰动词开头（getProducts / addProduct / updateProduct / deleteProduct）
+- Pinia store：useXxxStore；变量与函数：小驼峰；常量：大写下划线
+- 路由 path：小写中划线；接口路径：/api/模块复数
+
+## 接口层约定
+- 统一从 api/request（Axios 实例 / uni.request 封装）导入
+- 统一响应结构：{ code, message, data, total }；code=200 为成功
+- 401 清除登录态并跳转登录页；429 提示“请求过于频繁”；其他错误 toast 提示
+- 分页参数统一 page / size，size 默认 10，上限 50
+
+## 样式要求
+- 统一使用 CSS 变量定义主题色（--color-primary 等），禁止硬编码颜色
+- 组件样式一律 scoped（uni-app 中使用 rpx）
+- 主题色：助农绿 #2e7d32，强调橙 #ef6c00
+
+## 安全与合规
+- 数据库访问一律参数化查询，禁止字符串拼接 SQL
+- 敏感字段（手机号、金额、token）展示前脱敏；token 落盘前加密
+- 错误信息不外泄内部堆栈；对外只返回安全提示
+- 所有 AIGC 素材需标注“AI生成”标识并记录来源
+
+## 错误处理
+- 后端统一经 errorHandler 中间件返回，业务错误使用 AppError(code, message)
+- 前端所有请求异常在 request 层统一拦截处理，页面不重复 try/catch 兜底

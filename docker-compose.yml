@@ -1,0 +1,21 @@
+# 本地一键启动 MySQL（可选）：docker compose up -d
+# 启动后把 server/.env 的 DB_DRIVER 改成 mysql 即可
+version: "3.8"
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: rural-mall-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: "123456"
+      MYSQL_DATABASE: "助农商城"
+      TZ: Asia/Shanghai
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./database/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+      - ./database/seed.sql:/docker-entrypoint-initdb.d/02-seed.sql:ro
+      - mysql-data:/var/lib/mysql
+volumes:
+  mysql-data:

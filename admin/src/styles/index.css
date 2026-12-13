@@ -1,0 +1,21 @@
+:root {
+  --color-primary: #2e7d32;
+  --color-primary-light: #4caf50;
+  --color-accent: #ef6c00;
+  --color-bg: #f5f7f5;
+  --color-text: #263238;
+  --el-color-primary: #2e7d32;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+.page-card { background: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,.04); }
+.toolbar { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; align-items: center; }
+.toolbar .spacer { flex: 1; }
+.text-accent { color: var(--color-accent); font-weight: 600; }
+.text-price { color: #e53935; font-weight: 700; }
+.clickable { cursor: pointer; }

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f5e9"/>
+      <stop offset="1" stop-color="#c8e6c9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bg)"/>
+  <rect width="600" height="600" rx="48" fill="url(#glow)"/>
+  <ellipse cx="300" cy="500" rx="150" ry="26" fill="#000000" opacity="0.07"/>
+  
+  <g fill="#2e7d32">
+    <circle cx="300" cy="250" r="60"/>
+    <circle cx="230" cy="290" r="50"/>
+    <circle cx="370" cy="290" r="50"/>
+    <circle cx="265" cy="330" r="50"/>
+    <circle cx="335" cy="330" r="50"/>
+    <circle cx="300" cy="300" r="56"/>
+  </g>
+  <g fill="#43a047">
+    <circle cx="285" cy="245" r="22"/><circle cx="350" cy="285" r="20"/>
+    <circle cx="245" cy="295" r="20"/><circle cx="310" cy="325" r="22"/>
+  </g>
+  <path d="M300 360 L300 470 M300 400 L262 460 M300 400 L338 460" stroke="#7cb342" stroke-width="22" stroke-linecap="round" fill="none"/>
+
+  <text x="300" y="560" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="30"
+        fill="#ffffff" fill-opacity="0.9" text-anchor="middle" font-weight="600">高山西兰花</text>
+  <text x="300" y="70" font-size="46" text-anchor="middle">🥦</text>
+</svg>
